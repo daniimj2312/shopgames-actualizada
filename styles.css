@@ -1,0 +1,95 @@
+* {
+    margin:auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bungee", sans-serif;
+}
+
+body {
+    display: flex space-around;
+    flex-direction: column;
+    background-color: rgb(202, 231, 238);
+    color: white;
+    line-height: 1.6;
+}
+
+  .cabecera {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    text-align: center;
+    background: #5c6c96;
+    background: radial-gradient(circle,rgba(92, 108, 150, 1) 0%, rgba(198, 225, 245, 1) 31%, rgba(195, 218, 250, 1) 52%, rgba(195, 218, 250, 1) 76%, rgba(96, 137, 224, 1) 100%);
+    } 
+
+.navegacion ul {
+display: flex;
+justify-content: center;
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+.navegacion li {
+margin: 0 10px;
+}
+
+.noticias {
+    text-decoration: none; 
+}
+
+
+.overcooked {
+margin-bottom:40px;
+background-color: rgb(145, 180, 212);
+border: 0;
+width: 1200px;
+padding: 30px;
+border-radius: 10px;
+}
+
+.minecraft {
+    margin-bottom: 40px;
+    background-color:rgb(101, 128, 168) ;
+    border: 0;
+    width: 1200px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.Marioparty {
+background-color: rgb(177, 163, 241);
+border: 0;
+width: 1200px;
+padding: 30px;
+border-radius: 10px;
+}
+
+.noticiaover {
+background-color: #d194b8;
+border: 5px;
+width:900px;
+padding: 30px;
+}
+
+.noticiamine {
+background-color: rgb(120,46,27);
+border: 5px;
+width:900px;
+padding: 30px;
+}
+
+.ofertasjuegos {
+background-color: rgb(238, 185, 142);
+border: 5px;
+width: 600px;
+padding: 30px;
+}
+
+.recomendadosjuegos {
+background-color: rgb(206, 127, 91);
+border: 5px;
+width: 350px;
+padding: 30px;
+}
+
